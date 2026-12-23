@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>⌨️ Typing Speed Test</h1>
+            <p>Test your typing speed and improve your accuracy!</p>
+        </header>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h2 id="timer">60</h2>
+                <p>Time Left</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="wpm">0</h2>
+                <p>WPM</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="accuracy">100%</h2>
+                <p>Accuracy</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="errors">0</h2>
+                <p>Errors</p>
+            </div>
+
+        </div>
+
+        <div class="typing-container">
+
+            <h3>Type the following paragraph:</h3>
+
+            <div id="quote" class="quote"></div>
+
+            <textarea
+                id="input"
+                placeholder="Start typing here..."
+                disabled
+                spellcheck="false"
+            ></textarea>
+
+            <div class="buttons">
+                <button id="startBtn">Start Test</button>
+                <button id="restartBtn">Restart Test</button>
+            </div>
+
+            <p id="message">Click Start Test to begin!</p>
+
+        </div>
+
+        <div id="result" class="result hidden">
+
+            <h2>🎉 Test Completed!</h2>
+
+            <div class="result-details">
+                <p>Typing Speed: <strong id="finalWpm">0</strong> WPM</p>
+                <p>Accuracy: <strong id="finalAccuracy">0%</strong></p>
+                <p>Total Errors: <strong id="finalErrors">0</strong></p>
+                <p>Correct Characters: <strong id="finalCorrect">0</strong></p>
+            </div>
+
+            <button id="tryAgainBtn">Try Again</button>
+
+        </div>
+
+        <footer>
+            <p>Practice daily. Improve your typing speed! 🚀</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
